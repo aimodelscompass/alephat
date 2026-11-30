@@ -93,6 +93,18 @@ Local execution does not provide cloud sandbox isolation.
 - [Original announcement](https://blog.langchain.com/open-swe-an-open-source-framework-for-internal-coding-agents/) — Background on the internal coding-agent framework
 - [Security policy](SECURITY.md) — Report security concerns privately
 
+## Production Kubernetes Deployment Kit (Optional)
+
+Alephat is 100% open source under the MIT License and you can deploy the entire stack yourself using the docs and Helm chart in this repository.
+
+If you want to go from a fresh cluster to a hardened, production-ready coding factory in **30 minutes** (without spending days wiring Temporal mTLS certificates, IMDS-blocking NetworkPolicies, LiteLLM spend ceilings, and multi-cloud overlays), check out the companion kit from **AI Models Compass**:
+
+> **[The Kubernetes Software Factory Kit: Self-Hosting Alephat (+ Automation Pack)](https://aimodelscompass.gumroad.com/l/k8s-agentic-software-factory)**
+>
+> - **10-Chapter Illustrated Operator Manual (PDF + EPUB3):** 10-namespace Kubernetes topology, Temporal durability & KEDA scaling, Kata/gVisor/Substrate sandbox isolation, GitHub/Slack Socket Mode wiring, and a Top-15 Troubleshooting Playbook.
+> - **Turnkey Automation Pack (`alephat-k8s-production-kit.zip`):** 7 tested Bash scripts (`generate-secrets.sh`, `preflight-doctor.sh`, `deploy-k3s-vps.sh`, `deploy-gke-prod.sh`, `deploy-eks-prod.sh`, `smoke-test-factory.sh`, `cleanup-orphaned-sandboxes.sh`), 4 hardened Helm overlays (`k3s` VPS ~$30/mo, GKE Kata HA, AWS EKS, Agent Substrate), strict egress `NetworkPolicy` (blocks `169.254.169.254` IMDS & cluster LAN), LiteLLM budget guardrails, and ready-to-import GitHub & Slack App manifests.
+> - **More open engineering guides:** [aimodelscompass.com](https://aimodelscompass.com)
+
 ## License
 
 Alephat is licensed under the [MIT License](LICENSE).
